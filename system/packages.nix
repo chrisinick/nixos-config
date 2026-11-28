@@ -71,6 +71,10 @@
     networkmanager-openvpn
     remmina
 
+    # Crypto
+    sparrow
+    feather
+
     # Gnome apps
     gnome-font-viewer
     gnome-characters
